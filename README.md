@@ -1,1 +1,2 @@
 # Zombie-Survival.cpp
+A simple console-based survival game built using C++. The player must survive against waves of randomly generated zombies by choosing to attack or escape. Each wave becomes progressively challenging, testing both strategy and luck.
